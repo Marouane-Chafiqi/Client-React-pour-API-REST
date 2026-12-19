@@ -18,6 +18,6 @@ Lance-le avec : mvn spring-boot:run
 - src/App.js               assemble le formulaire + la liste
 - src/components/CompteForm.js, CompteList.js
 
-## Depannage
-- "Impossible de charger les comptes" : backend arrete, ou erreur CORS (voir console F12)
-- Port 3000 occupe : React propose un autre port ; mets-le dans CorsConfig.java
+## ScreenShots
+<img width="642" height="173" alt="Capture d&#39;écran 2026-12-19 160145" src="https://github.com/user-attachments/assets/fbe1f3cb-78c8-43b9-bdef-570a9b1707b0" />
+<img width="656" height="389" alt="Capture d&#39;écran 2026-12-19 160201" src="https://github.com/user-attachments/assets/df7772ed-5cb7-40cc-9cd5-4306cf488584" />
